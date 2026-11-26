@@ -1,3 +1,8 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+
 var stooge = {
     "first-name": "Jerome",
     "last-name": "Howard"
@@ -8,9 +13,9 @@ stooge.middle_name = 'Lester';
 stooge.nickname = 'Curly';
 stooge['height'] = '6 ft';
 
-document.writeln('stooge middle name is ', stooge.middle_name); // can use dot because '_' conforms to naming standard
-document.writeln('stooge hight is ', stooge['height']); // try diff syntax
-document.writeln('stooge nickname is ', stooge.nickname);
+document.writeln('stooge middle name is ', stooge.middle_name, '<br>'); // can use dot because '_' conforms to naming standard
+document.writeln('stooge hight is ', stooge['height'], '<br>'); // try diff syntax
+document.writeln('stooge nickname is ', stooge.nickname, '<br>');
  
 if (typeof Object.create !== 'function') {
     Object.create = function (o) {
@@ -23,10 +28,14 @@ if (typeof Object.create !== 'function') {
 // prototype inherit from stooge
 var another_stooge = Object.create(stooge);
 
-document.writeln("\n", 'another_stooge nickname is ', another_stooge.nickname);
+document.writeln("\n", 'another_stooge nickname is ', another_stooge.nickname, '<br>');
 updated_nickname = another_stooge.nickname = 'Moe';
-document.writeln('another_stooge updated nickname is (two times) ', updated_nickname, ' ', another_stooge.nickname);
+document.writeln('another_stooge updated nickname is (two times) ', updated_nickname, ' ', another_stooge.nickname, '<br>');
 
 // delete nickname property from another_stooge
 delete another_stooge.nickname;
 document.writeln('another_stooge nickname after delete property is ', another_stooge.nickname);
+
+</script>
+</body>
+</html>

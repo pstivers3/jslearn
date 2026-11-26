@@ -1,3 +1,8 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+
 // crreate flight object
 var flight = {
     airline: "Oceanic",
@@ -10,7 +15,7 @@ var flight = {
 };
 
 // enumerate object properties
-document.writeln('\n**** enumerate, filtering functions ****');
+document.writeln('\n**** enumerate, filtering functions ****', '<br>');
 var name;
 for (name in flight) {
     if (typeof flight[name] !== 'function') {
@@ -18,13 +23,13 @@ for (name in flight) {
     }
 }
 
-document.writeln('\n**** enumerate, no filters ****');
+document.writeln('\n**** enumerate, no filters ****', '<br>');
 var name;
 for (name in flight) {
        document.writeln(name + ': ' + flight[name]);
 }
 
-document.writeln('\n**** enumerate, specific properties ****');
+document.writeln('\n**** enumerate, specific properties ****', '<br>');
 var i;
 var properties = [
     flight.airline,
@@ -37,5 +42,7 @@ for (i = 0; i < properties.length; i += 1) {
    // console.log(`flight.${properties[i]} = ${flight[properties[i]}`);
 }
 
-
+</script>
+</body>
+</html>
 
