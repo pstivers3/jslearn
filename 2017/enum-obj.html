@@ -1,7 +1,11 @@
 <!DOCTYPE html>
 <html>
 <body>
-<script>
+<pre><script>
+
+// updated Nov, 2026
+
+"use strict";
 
 // crreate flight object
 var flight = {
@@ -15,7 +19,7 @@ var flight = {
 };
 
 // enumerate object properties
-document.writeln('\n**** enumerate, filtering functions ****', '<br>');
+document.writeln('\n**** enumerate, filtering functions ****');
 var name;
 for (name in flight) {
     if (typeof flight[name] !== 'function') {
@@ -23,13 +27,13 @@ for (name in flight) {
     }
 }
 
-document.writeln('\n**** enumerate, no filters ****', '<br>');
+document.writeln('\n**** enumerate, no filters ****');
 var name;
 for (name in flight) {
        document.writeln(name + ': ' + flight[name]);
 }
 
-document.writeln('\n**** enumerate, specific properties ****', '<br>');
+document.writeln('\n**** enumerate, specific properties ****');
 var i;
 var properties = [
     flight.airline,
@@ -42,7 +46,7 @@ for (i = 0; i < properties.length; i += 1) {
    // console.log(`flight.${properties[i]} = ${flight[properties[i]}`);
 }
 
-</script>
+</script></pre>
 </body>
 </html>
 
